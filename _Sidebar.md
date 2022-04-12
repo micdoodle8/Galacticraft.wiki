@@ -1,0 +1,1 @@
+![](https://bnetproduct-a.akamaihd.net//fa4/878a1859e39bbe78961bdc409a7f51db-sc2-logo.png)
